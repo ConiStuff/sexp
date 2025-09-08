@@ -19,3 +19,6 @@ GPU: Mali-G71
 
 Configurations: 32GB 4GB RAM, 64GB 4GB RAM
 
+## Downgrade
+[Downgrade to Samsung Experience 9.0](/sexp/docs/devices/jackpotlte/downgrade)
+
