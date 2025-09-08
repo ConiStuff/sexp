@@ -12,4 +12,4 @@ Select your device below:
 TODO
 
 # Galaxy A
-[Galaxy A8 2018 (jackpotlte)](/sexp/docs/devices/jackpotlte.md)
+[Galaxy A8 2018 (jackpotlte)](/sexp/docs/devices/jackpotlte)
